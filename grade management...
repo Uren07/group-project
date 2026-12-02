@@ -1,0 +1,125 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "marks = {}\n",
+        "def validate_mark(mark):\n",
+        "    try:\n",
+        "        mark = float(mark)\n",
+        "        if mark >= 0 and mark <= 100:\n",
+        "            return True\n",
+        "        else:\n",
+        "            return False\n",
+        "    except ValueError:\n",
+        "        return False\n",
+        "\n",
+        "def enter_mark():\n",
+        "    assessment_name = input(\"Please enter assessment name: \")\n",
+        "\n",
+        "    if assessment_name in marks:\n",
+        "        print(\"assessment already exists.\")\n",
+        "    else:\n",
+        "        mark = input(\"Please enter your mark: \")\n",
+        "\n",
+        "        if validate_mark(mark):\n",
+        "            marks[assessment_name] = float(mark)\n",
+        "            print(\"successful\")\n",
+        "        else:\n",
+        "            print(\"Invalid mark!\")\n",
+        "\n",
+        "def edit_mark():\n",
+        "    assessment_name = input(\"Please enter assessment name: \")\n",
+        "\n",
+        "    if assessment_name in marks:\n",
+        "        mark = input(\"Please enter your mark: \")\n",
+        "\n",
+        "        if validate_mark(mark):\n",
+        "            marks[assessment_name] = float(mark)\n",
+        "            print(\"Mark has been updated successfully!\")\n",
+        "        else:\n",
+        "            print(\"Invalid mark!\")\n",
+        "    else:\n",
+        "        print(\"This assessment does not exist...\")\n",
+        "\n",
+        "def view_mark():\n",
+        "\n",
+        "    if marks == {}:\n",
+        "        print(\"There are no available marks, Please try again.\")\n",
+        "\n",
+        "    else:\n",
+        "        for assessment_name in marks:\n",
+        "            print(assessment_name, marks[assessment_name], \"%\")\n",
+        "while True:\n",
+        "    print(\"\\nGrade Management System\")\n",
+        "    print(\"1. Enter Mark\")\n",
+        "    print(\"2. Edit Mark\")\n",
+        "    print(\"3. View Marks\")\n",
+        "    print(\"4. Exit\")\n",
+        "\n",
+        "    choice = input(\"Choose an option: \")\n",
+        "\n",
+        "    if choice == \"1\":\n",
+        "        enter_mark()\n",
+        "    elif choice == \"2\":\n",
+        "        edit_mark()\n",
+        "    elif choice == \"3\":\n",
+        "        view_mark()\n",
+        "    elif choice == \"4\":\n",
+        "        print(\"Goodbye ;) \")\n",
+        "        break\n",
+        "    else:\n",
+        "        print(\"Invalid choice.\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "qY8a9_6Uv4Ex",
+        "outputId": "f97ad967-b1f8-410d-a81f-bd126529ebb1"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "\n",
+            "Grade Management System\n",
+            "1. Enter Mark\n",
+            "2. Edit Mark\n",
+            "3. View Marks\n",
+            "4. Exit\n",
+            "Choose an option: 1\n",
+            "Please enter assessment name: cc\n",
+            "Please enter your mark: 3\n",
+            "successful\n",
+            "\n",
+            "Grade Management System\n",
+            "1. Enter Mark\n",
+            "2. Edit Mark\n",
+            "3. View Marks\n",
+            "4. Exit\n",
+            "Choose an option: 4\n",
+            "Goodbye ;) \n"
+          ]
+        }
+      ]
+    }
+  ]
+}
