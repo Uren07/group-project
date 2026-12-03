@@ -14,19 +14,19 @@ while ContinueAssignmentLoop == True:
  print ("please select one of the following (Add Assignment/Edit Assignment/Delete Assignment/View Assignment/Quit)")
  AssignmentChoice = input("-")
 
- if AssignmentChoice == "Add Assignment" or AssignmentChoice == "Add":
+ if AssignmentChoice == "Add Assignment" or AssignmentChoice == "Add" or Assignmenthoice == "add" or AssignmentChoice == "add assignment" or AssignmentChoice == "Add assignment":
    Assignment = input("please enter the assignment: ")
    print(f"{Assignment}")
 
- elif AssignmentChoice == "Edit Assignment" or AssignmentChoice == "Edit":
+ elif AssignmentChoice == "Edit Assignment" or AssignmentChoice == "Edit" or AssignmentChoice == "edit" or AssignmentChoice == "edit assignment" or AssignmentChoice == "Edit assignment":
    Assignment = input("please enter the New assignment: ")
    print(f"{Assignment}")
 
- elif AssignmentChoice == "Delete Assignment" or AssignmentChoice == "Delete":
+ elif AssignmentChoice == "Delete Assignment" or AssignmentChoice == "Delete" or AssignmentChoice == "delete" or AssigmentChoice == "delete assignment" or AssignmentChoice == "Delete assignment":
    Assignment = ""
 
    print("Assignment Has been deleted")
- elif AssignmentChoice == "View Assignment" or AssignmentChoice == "View":
+ elif AssignmentChoice == "View Assignment" or AssignmentChoice == "View" or AssignmentChoice == "view" or AssignmentChoice == "view assignment" or AssignmentChoice == "View assignment":
   if Assignment == "":
    print("there is no assignment data available")
   else:
