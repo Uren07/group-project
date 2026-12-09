@@ -14,12 +14,12 @@ while ContinueAssignmentLoop == True:
  print ("please select one of the following (Add Assignment/Edit Assignment/Delete Assignment/View Assignment/Quit)")
  AssignmentChoice = input("-")
 
- if AssignmentChoice == "Add Assignment" or AssignmentChoice == "Add" or Assignmenthoice == "add" or AssignmentChoice == "add assignment" or AssignmentChoice == "Add assignment":
+ if AssignmentChoice == "Add Assignment" or AssignmentChoice == "Add" or AssignmentChoice == "add" or AssignmentChoice == "add assignment" or AssignmentChoice == "Add assignment":
    Assignment = input("please enter the assignment: ")
    print(f"{Assignment}")
 
  elif AssignmentChoice == "Edit Assignment" or AssignmentChoice == "Edit" or AssignmentChoice == "edit" or AssignmentChoice == "edit assignment" or AssignmentChoice == "Edit assignment":
-   Assignment = input("please enter the New assignment: ")
+   Assignment = input("please enter the new assignment: ")
    print(f"{Assignment}")
 
  elif AssignmentChoice == "Delete Assignment" or AssignmentChoice == "Delete" or AssignmentChoice == "delete" or AssigmentChoice == "delete assignment" or AssignmentChoice == "Delete assignment":
